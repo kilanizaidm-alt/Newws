@@ -1,8 +1,6 @@
 {
-  "attempted_at": "2026-11-28T15:41:55.261683+00:00",
+  "attempted_at": "2026-11-29T15:43:05.248098+00:00",
   "lesson_status": "unavailable",
-  "report_count": 14,
-  "failed_feeds": [
-    "UN News (en)"
-  ]
+  "report_count": 19,
+  "failed_feeds": []
 }
