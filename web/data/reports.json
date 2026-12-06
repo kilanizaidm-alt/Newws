@@ -1,80 +1,161 @@
 {
-  "fetched_at": "2026-12-05T15:47:51.784593+00:00",
-  "window_start": "2026-12-02T15:47:51.784593+00:00",
+  "fetched_at": "2026-12-06T15:49:17.947296+00:00",
+  "window_start": "2026-12-03T15:49:17.947296+00:00",
   "reports": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T13:24:41+00:00"
+    },
+    {
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T13:04:25+00:00"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T12:17:02+00:00"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T12:09:52+00:00"
+    },
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T10:51:18+00:00"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-06T08:58:29+00:00"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-05T15:39:33+00:00"
+      "published_at": "2026-12-06T03:21:21+00:00"
     },
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-05T15:11:37+00:00"
+      "published_at": "2026-12-06T02:39:16+00:00"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-05T12:28:39+00:00"
+      "published_at": "2026-12-06T01:04:36+00:00"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-05T10:59:40+00:00"
+      "published_at": "2026-12-05T23:02:49+00:00"
     },
     {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-05T10:04:08+00:00"
+      "published_at": "2026-12-05T12:00:00+00:00"
     },
     {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-05T08:54:40+00:00"
+      "published_at": "2026-12-05T12:00:00+00:00"
     },
     {
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-05T06:56:25+00:00"
+      "published_at": "2026-12-05T12:00:00+00:00"
     },
     {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-05T06:05:38+00:00"
+      "title": "الأمين العام بعد تكريمه في الدوحة: لن يتحقق السلام في الشرق الأوسط بدون الاعتراف بحقوق الشعب الفلسطيني",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145818",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-05T12:00:00+00:00"
     },
     {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-05T06:02:51+00:00"
+      "published_at": "2026-12-04T12:00:00+00:00"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-05T03:48:08+00:00"
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "اليمن - الأمم المتحدة تتمكن من إرسال قافلة مساعدات إلى تعز لأول مرة منذ تصاعد القتال",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145817",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "الأمم المتحدة: الصومال يواجه تصاعدا في الأمراض والفيضانات في ظل تدهور نظامه الصحي",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145813",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "title": "منظمة الصحة العالمية تحذر من انتشار التهاب السحايا في غزة في ظل غياب المعدات المختبرية",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145812",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-04T12:00:00+00:00"
     }
   ],
-  "failed_feeds": [
-    "UN News (en)",
-    "UN News (ar)"
-  ]
+  "failed_feeds": []
 }
