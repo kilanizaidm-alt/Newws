@@ -1,55 +1,125 @@
 {
-  "fetched_at": "2026-12-22T14:23:33.026032+00:00",
-  "window_start": "2026-12-19T14:23:33.026032+00:00",
+  "fetched_at": "2026-12-23T14:04:30.215239+00:00",
+  "window_start": "2026-12-20T14:04:30.215239+00:00",
   "reports": [
     {
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-22T14:22:21+00:00"
+      "published_at": "2026-12-23T13:37:26+00:00"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-22T14:07:48+00:00"
+      "published_at": "2026-12-23T11:09:01+00:00"
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-22T14:04:29+00:00"
+      "published_at": "2026-12-23T10:59:03+00:00"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-22T12:57:35+00:00"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-22T12:42:34+00:00"
+      "published_at": "2026-12-23T10:54:54+00:00"
     },
     {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-22T12:25:25+00:00"
+      "published_at": "2026-12-23T10:18:51+00:00"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-23T08:04:26+00:00"
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-23T08:03:46+00:00"
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-23T03:03:02+00:00"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-23T01:18:57+00:00"
+    },
+    {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-23T00:36:26+00:00"
+    },
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
       "title": "As super El Niño peaks, impact will last through 2027",
@@ -59,25 +129,46 @@
       "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-22T11:56:42+00:00"
+      "title": "الاستجابة الإنسانية عام 2026: مساعدات منقذة للحياة لـ95 مليون شخص",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145917",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-22T11:40:09+00:00"
+      "title": "اليمن - نزوح نحو 430 ألف شخص منذ أغسطس، والخدمات الأساسية في تعز تتعرض لتهديد متزايد",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145916",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-22T09:11:43+00:00"
+      "title": "مسؤول أممي يعقد \"اجتماعا مثمرا\" مع وزير خارجية إيران حول مضيق هرمز",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145915",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "جفاف وفيضانات وحرارة مرتفعة، آثار ظاهرة النينيو ستستمر في عام 2027",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145912",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "أطفال أوكرانيا يلتمسون الأمان في مخابئ تحت الأرض مع استمرار الحرب",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145914",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "title": "الأمم المتحدة تناشد توفير 4.6 مليار دولار لمساعدة 3 ملايين شخص في الأرض الفلسطينية المحتلة في 2027",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145911",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
       "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
@@ -94,49 +185,33 @@
       "published_at": "2026-12-21T12:00:00+00:00"
     },
     {
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "title": "مجلس الأمن يوصي باختيار المسؤولة الأممية كاثرين بولارد أمينة عامة بالنيابة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145890",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-21T12:00:00+00:00"
     },
     {
-      "title": "Famine projected in three areas of South Sudan by March",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "title": "لاكروا: انسحاب اليونيفيل مرحلة انتقالية مهمة، ولا يعني انتهاء دور الأمم المتحدة في لبنان",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145910",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-21T12:00:00+00:00"
     },
     {
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "title": "الأمم المتحدة تحذر من تدهور الوضع في السودان وتجدد الدعوة لوقف تدفق الأسلحة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145907",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-21T12:00:00+00:00"
     },
     {
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "title": "تحذير أممي من مجاعة وشيكة في ثلاث مناطق في جنوب السودان",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145908",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-20T12:00:00+00:00"
-    },
-    {
-      "title": "The courage to speak out and defend human rights",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-20T12:00:00+00:00"
     }
   ],
-  "failed_feeds": [
-    "UN News (ar)"
-  ]
+  "failed_feeds": []
 }
