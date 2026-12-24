@@ -1,13 +1,111 @@
 {
-  "fetched_at": "2026-12-23T14:04:30.215239+00:00",
-  "window_start": "2026-12-20T14:04:30.215239+00:00",
+  "fetched_at": "2026-12-24T14:07:33.003089+00:00",
+  "window_start": "2026-12-21T14:07:33.003089+00:00",
   "reports": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-23T13:37:26+00:00"
+      "published_at": "2026-12-24T13:27:00+00:00"
+    },
+    {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T13:22:27+00:00"
+    },
+    {
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T13:07:54+00:00"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T12:52:12+00:00"
+    },
+    {
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T12:46:02+00:00"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T12:32:00+00:00"
+    },
+    {
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T12:22:55+00:00"
+    },
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T11:29:05+00:00"
+    },
+    {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T11:15:33+00:00"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T04:50:47+00:00"
+    },
+    {
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
       "title": "Iran: Repression intensifies a year after protest crackdown",
@@ -31,99 +129,50 @@
       "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T11:09:01+00:00"
+      "title": "الجمعية العامة تعين كاثرين بولارد أمينة عامة للأمم المتحدة بالنيابة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145920",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T10:59:03+00:00"
+      "title": "عام 2026 يشهد أكبر عدد لهجمات المستوطنين في الضفة الغربية منذ 20 سنة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145922",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T10:54:54+00:00"
+      "title": "أفغانستان – الأمم المتحدة تتابع بقلق تقارير عن غارة جوية أسفرت عن مقتل مدنيين",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145921",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T10:18:51+00:00"
+      "title": "قبل عيد الميلاد والعام الجديد، غوتيريش يؤكد أن السلام ليس مجرد بادرة موسمية، بل مسؤولية يومية",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145919",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T08:04:26+00:00"
+      "title": "كاثرين بولارد - مسيرة مهنية حافلة في الأمم المتحدة بعيدا عن الأضواء",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145918",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "title": "UN80: What’s changed, what’s next and why UN reform matters",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+      "publisher": "UN News",
       "language": "en",
-      "published_at": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T03:03:02+00:00"
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-23T00:36:26+00:00"
+      "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "As super El Niño peaks, impact will last through 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
       "publisher": "UN News",
       "language": "en",
       "published_at": "2026-12-22T12:00:00+00:00"
@@ -162,55 +211,6 @@
       "publisher": "UN News",
       "language": "ar",
       "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "الأمم المتحدة تناشد توفير 4.6 مليار دولار لمساعدة 3 ملايين شخص في الأرض الفلسطينية المحتلة في 2027",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145911",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "مجلس الأمن يوصي باختيار المسؤولة الأممية كاثرين بولارد أمينة عامة بالنيابة",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145890",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "لاكروا: انسحاب اليونيفيل مرحلة انتقالية مهمة، ولا يعني انتهاء دور الأمم المتحدة في لبنان",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145910",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "الأمم المتحدة تحذر من تدهور الوضع في السودان وتجدد الدعوة لوقف تدفق الأسلحة",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145907",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "تحذير أممي من مجاعة وشيكة في ثلاث مناطق في جنوب السودان",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145908",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-21T12:00:00+00:00"
     }
   ],
   "failed_feeds": []
