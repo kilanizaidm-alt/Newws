@@ -1,55 +1,97 @@
 {
-  "fetched_at": "2026-12-24T14:07:33.003089+00:00",
-  "window_start": "2026-12-21T14:07:33.003089+00:00",
+  "fetched_at": "2026-12-25T14:04:57.253406+00:00",
+  "window_start": "2026-12-22T14:04:57.253406+00:00",
   "reports": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T13:27:00+00:00"
+      "published_at": "2026-12-25T13:03:48+00:00"
     },
     {
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T13:22:27+00:00"
+      "published_at": "2026-12-25T01:21:15+00:00"
     },
     {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T13:07:54+00:00"
+      "published_at": "2026-12-25T00:22:28+00:00"
     },
     {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T12:52:12+00:00"
+      "published_at": "2026-12-24T23:45:25+00:00"
     },
     {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T12:46:02+00:00"
+      "published_at": "2026-12-24T22:55:49+00:00"
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T12:32:00+00:00"
+      "published_at": "2026-12-24T20:56:02+00:00"
     },
     {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-24T12:22:55+00:00"
+      "published_at": "2026-12-24T20:54:43+00:00"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T19:53:56+00:00"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T19:30:36+00:00"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-24T19:16:27+00:00"
+    },
+    {
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-24T12:00:00+00:00"
     },
     {
       "title": "War-torn Sudan launches polio vaccine drive in 12 states",
@@ -66,25 +108,32 @@
       "published_at": "2026-12-24T12:00:00+00:00"
     },
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-24T11:29:05+00:00"
+      "title": "عيد الميلاد في غزة - صلوات من أجل السلام وأمل في مستقبل آمن للأطفال",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145926",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-24T12:00:00+00:00"
     },
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-24T11:15:33+00:00"
+      "title": "اليمن - الأمم المتحدة تجدد الدعوة لحماية المدنيين وتواصل تقديم المساعدات",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145925",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-24T12:00:00+00:00"
     },
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-24T04:50:47+00:00"
+      "title": "مفوض حقوق الإنسان يعرب عن الجزع إزاء خطط الولايات المتحدة ترحيل لاجئين صوماليين",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145924",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "title": "\"لا أحد يرغب في تكرار أهوال المجاعة\"، مشاهدات مسؤولة أممية عن المعاناة الإنسانية في الصومال",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145839",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-24T12:00:00+00:00"
     },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -117,13 +166,6 @@
     {
       "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
       "publisher": "UN News",
       "language": "en",
       "published_at": "2026-12-23T12:00:00+00:00"
@@ -162,55 +204,6 @@
       "publisher": "UN News",
       "language": "ar",
       "published_at": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "title": "UN80: What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "الاستجابة الإنسانية عام 2026: مساعدات منقذة للحياة لـ95 مليون شخص",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145917",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "اليمن - نزوح نحو 430 ألف شخص منذ أغسطس، والخدمات الأساسية في تعز تتعرض لتهديد متزايد",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145916",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "مسؤول أممي يعقد \"اجتماعا مثمرا\" مع وزير خارجية إيران حول مضيق هرمز",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145915",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "جفاف وفيضانات وحرارة مرتفعة، آثار ظاهرة النينيو ستستمر في عام 2027",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145912",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "أطفال أوكرانيا يلتمسون الأمان في مخابئ تحت الأرض مع استمرار الحرب",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145914",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-22T12:00:00+00:00"
     }
   ],
   "failed_feeds": []
