@@ -1,118 +1,111 @@
 {
-  "fetched_at": "2026-12-28T16:58:51.527270+00:00",
-  "window_start": "2026-12-25T16:58:51.527270+00:00",
+  "fetched_at": "2026-12-29T15:14:47.383138+00:00",
+  "window_start": "2026-12-26T15:14:47.383138+00:00",
   "reports": [
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T14:27:41+00:00"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T13:52:30+00:00"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T11:22:35+00:00"
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T11:19:52+00:00"
+    },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-28T16:36:02+00:00"
+      "published_at": "2026-12-29T05:18:53+00:00"
     },
     {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-28T14:47:15+00:00"
+      "published_at": "2026-12-29T02:49:28+00:00"
     },
     {
-      "title": "Why has the US launched an attack on Cuba?",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-28T14:19:07+00:00"
+      "published_at": "2026-12-29T01:41:10+00:00"
     },
     {
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-28T12:07:00+00:00"
+      "published_at": "2026-12-29T01:01:47+00:00"
     },
     {
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T00:08:40+00:00"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2026-12-29T00:02:30+00:00"
+    },
+    {
+      "title": "غزة – ضربات تسفر عن مقتل مدنيين، وتضرر منشآت تستخدمها الأمم المتحدة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145933",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-28T12:00:00+00:00"
     },
     {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "title": "اليمن - مزيد من الضحايا والنازحين في تعز، ووصول محدود بسبب الأعمال العدائية وقيود الحركة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145932",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-28T12:00:00+00:00"
     },
     {
-      "title": "12 reasons to be optimistic about global health in 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "title": "الأمم المتحدة تدعو إلى الاستثمار في السلام ومستقبل الأطفال المتأثرين بالنزاعات المسلحة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145929",
       "publisher": "UN News",
-      "language": "en",
+      "language": "ar",
       "published_at": "2026-12-28T12:00:00+00:00"
     },
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T10:58:53+00:00"
-    },
-    {
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T09:35:35+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people in a care home",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T07:15:27+00:00"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T03:37:58+00:00"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-28T03:10:33+00:00"
-    },
-    {
-      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "title": "السودان – الأمم المتحدة تدعو لوقف الهجمات عبر الحدود وتحذر من عواقب التصعيد الإقليمي",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145930",
       "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-27T12:00:00+00:00"
+      "language": "ar",
+      "published_at": "2026-12-28T12:00:00+00:00"
     },
     {
-      "title": "Escalating violence forces thousands to flee in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "title": "الأمم المتحدة تدين الضربة العسكرية الأمريكية على كوبا",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145931",
       "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-27T12:00:00+00:00"
+      "language": "ar",
+      "published_at": "2026-12-28T12:00:00+00:00"
     },
     {
       "title": "السودان – التصعيد في ولاية القضارف يهدد المدنيين ويدفع الآلاف للفرار",
@@ -120,21 +113,9 @@
       "publisher": "UN News",
       "language": "ar",
       "published_at": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "title": "من دبي إلى غزة وفيجي - خبراء ميدانيون مخضرمون يديرون أكبر مركز أممي للمساعدات الطارئة",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145923",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-26T12:00:00+00:00"
     }
   ],
-  "failed_feeds": []
+  "failed_feeds": [
+    "UN News (en)"
+  ]
 }
