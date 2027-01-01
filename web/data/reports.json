@@ -1,20 +1,90 @@
 {
-  "fetched_at": "2026-12-31T14:44:39.941293+00:00",
-  "window_start": "2026-12-28T14:44:39.941293+00:00",
+  "fetched_at": "2027-01-01T15:10:27.613743+00:00",
+  "window_start": "2026-12-29T15:10:27.613743+00:00",
   "reports": [
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-31T13:29:33+00:00"
+      "published_at": "2027-01-01T14:39:55+00:00"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "language": "en",
-      "published_at": "2026-12-31T12:33:17+00:00"
+      "published_at": "2027-01-01T13:10:09+00:00"
+    },
+    {
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T12:16:53+00:00"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T11:47:07+00:00"
+    },
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T10:41:37+00:00"
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T06:13:43+00:00"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T02:52:11+00:00"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "language": "en",
+      "published_at": "2027-01-01T02:43:08+00:00"
+    },
+    {
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "publisher": "UN News",
+      "language": "en",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
       "title": "Gaza farmers slowly return to damaged fields",
@@ -38,60 +108,46 @@
       "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T11:25:36+00:00"
+      "title": "مكتب حقوق الإنسان: انتهاكات إسرائيل لحقوق الفلسطينيين تتواصل حتى نهاية 2026",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145951",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T11:08:35+00:00"
+      "title": "مزارعو غزة يعودون تدريجيا إلى أراضيهم الزراعية المتضررة",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145950",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T10:52:37+00:00"
+      "title": "مفوض حقوق الإنسان يدعو روسيا وأوكرانيا إلى احترام وقف إطلاق النار بمناسبة العام الجديد",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145949",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T10:26:02+00:00"
+      "title": "فولكر تورك: التصعيد في ولاية القضارف يشكل اتساعا مقلقا للنزاع في السودان",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145948",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T10:11:44+00:00"
+      "title": "الجمعية العامة تعتمد ميزانية الأمم المتحدة لعام 2027 بقيمة 3.39 مليار دولار",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145947",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T08:35:33+00:00"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T07:20:23+00:00"
-    },
-    {
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "language": "en",
-      "published_at": "2026-12-31T06:48:52+00:00"
+      "title": "غوتيريش يودّع موظفي الأمم المتحدة ويكرّم ذكرى الزملاء الذين قضوا أثناء أداء الواجب",
+      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145946",
+      "publisher": "UN News",
+      "language": "ar",
+      "published_at": "2026-12-31T12:00:00+00:00"
     },
     {
       "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
@@ -148,69 +204,6 @@
       "publisher": "UN News",
       "language": "ar",
       "published_at": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "title": "الأمم المتحدة تدعو إلى \"وحدة الهدف الوطني\" في لبنان وتؤكد التزامها بدعمه",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145940",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "title": "غوتيريش يجدد دعوته للإفراج الفوري عن الموظفين الأمميين المحتجزين لدى الحوثيين في اليمن",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145941",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "Security Council LIVE: US attack on Cuba",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "publisher": "UN News",
-      "language": "en",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "غزة - الأمطار تغمر الخيام والمباني المتضررة وتفاقم معاناة النازحين",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145939",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "اليمن – عدد النازحين يرتفع إلى أكثر من 450 ألفا، وتقديم مساعدات إنسانية إلى مئات الآلاف",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145938",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "12 سببا للتفاؤل بشأن الصحة العالمية في عام 2026",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145928",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "الأمم المتحدة تدعو الولايات المتحدة وكوبا لخفض حدة التوترات وتجنب مزيد من التصعيد",
-      "url": "https://news.un.org/feed/view/ar/story/2026/12/1145937",
-      "publisher": "UN News",
-      "language": "ar",
-      "published_at": "2026-12-29T12:00:00+00:00"
     }
   ],
   "failed_feeds": []
